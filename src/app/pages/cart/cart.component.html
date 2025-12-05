@@ -1,0 +1,56 @@
+<div class="cart-container">
+  <h1>Mon Panier</h1>
+
+  <div *ngIf="cartItems.length === 0">
+    <p>Votre panier est vide.</p>
+    <a routerLink="/products" class="btn">Voir les Produits</a>
+  </div>
+
+  <table *ngIf="cartItems.length > 0">
+    <thead>
+      <tr>
+        <th>Produit</th>
+        <th>Prix</th>
+        <th>Quantité</th>
+        <th>Total</th>
+        <th>Supprimer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of cartItems">
+        <td>{{ item.name }}</td>
+        <td>{{ item.price }} €</td>
+        <td>
+          <input type="number" [(ngModel)]="item.quantity" (change)="updateTotal()" min="1">
+        </td>
+        <td>{{ item.price * item.quantity | number:'1.2-2' }} €</td>
+        <td><button (click)="removeItem(item)">X</button></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="cart-summary" *ngIf="cartItems.length > 0">
+    <h3>Total Panier : {{ total | number:'1.2-2' }} €</h3>
+
+    <!-- 👉 Bouton imprimer reçu -->
+    <button class="btn" (click)="printReceipt()">Passer à la commande</button>
+  </div>
+</div>
+
+<!-- 👉 CONTENU DU REÇU (caché) -->
+<div id="receipt" style="display:none">
+  <h2>Reçu de commande</h2>
+  <p>Date : {{ today | date:'dd/MM/yyyy HH:mm' }}</p>
+
+  <h3>Produits :</h3>
+  <ul>
+    <li *ngFor="let item of cartItems">
+      {{ item.name }} — {{ item.quantity }} × {{ item.price }} €  
+      = {{ item.price * item.quantity | number:'1.2-2' }} €
+    </li>
+  </ul>
+
+  <h3>Total : {{ total | number:'1.2-2' }} €</h3>
+
+  <p>Merci pour votre achat ❤️</p>
+</div>

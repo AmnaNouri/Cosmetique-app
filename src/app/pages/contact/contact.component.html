@@ -1,0 +1,19 @@
+<div class="contact-container">
+  <h1>Contactez-nous</h1>
+
+  <form (ngSubmit)="submitForm()">
+ <input placeholder="Nom" [(ngModel)]="messageData.name" name="name" required>
+<input placeholder="Email" [(ngModel)]="messageData.email" name="email" required>
+<textarea placeholder="Message" [(ngModel)]="messageData.message" name="message" required></textarea>
+<button (click)="submitForm()">Envoyer</button>
+
+</form>
+
+  <div class="info">
+    <p><strong>Email:</strong> contact@cosmostat.com</p>
+    <p><strong>Téléphone:</strong> +216 123 456 789</p>
+    <p><strong>Adresse:</strong> 123 Rue de la Beauté, Tunis, Tunisie</p>
+  </div>
+
+  
+</div>

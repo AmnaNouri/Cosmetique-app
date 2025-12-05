@@ -1,0 +1,141 @@
+.about-container {
+  padding: 3rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-container h1 {
+  color: #160808;
+  margin-bottom: 2rem;
+  text-align: center;   /* ✔ Centre le titre */
+}
+
+
+.about-container h1 span {
+  color: #c94c4c;
+}
+
+/* Histoire */
+.story-box {
+  background: #fff9fb;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  max-width: 900px;
+  margin: 0 auto 3rem;
+}
+
+.story-box p {
+  color: #555;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+/* Valeurs */
+.values h2 {
+  margin-bottom: 1rem;
+}
+
+.values-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin-bottom: 3rem;
+}
+
+.value-card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.value-card img {
+  width: 55px;
+  margin-bottom: 1rem;
+}
+
+.value-card h3 {
+  color: #c94c4c;
+  margin-bottom: 0.5rem;
+}
+
+.value-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Équipe */
+.team h2 {
+  margin-bottom: 0.5rem;
+}
+
+.team-desc {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.team-member {
+  text-align: center;
+  width: 200px;
+}
+
+.team-member img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.team-member img:hover {
+  transform: scale(1.05);
+}
+
+.team-member h4 {
+  margin-top: 0.7rem;
+  color: #c94c4c;
+}
+
+.team-member p {
+  color: #555;
+}
+
+/* Certifications */
+.cert-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.cert-grid img {
+  width: 110px;
+  filter: drop-shadow(0 3px 8px rgba(0,0,0,0.1));
+  transition: transform 0.3s;
+}
+
+.cert-grid img:hover {
+  transform: scale(1.1);
+}
+.story-box h2 { 
+  text-align: center;
+  margin-bottom: 1.5rem;
+}

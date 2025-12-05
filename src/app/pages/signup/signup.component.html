@@ -1,0 +1,12 @@
+<div class="signup-container">
+  <h1>Inscription</h1>
+
+<form (ngSubmit)="signup()" #signupForm="ngForm">
+<input type="text" placeholder="Nom" [(ngModel)]="user.username" name="username" required>
+  <input type="email" placeholder="Email" [(ngModel)]="user.email" name="email" required>
+  <input type="password" placeholder="Mot de passe" [(ngModel)]="user.password" name="password" required>
+  <button type="submit">S'inscrire</button>
+</form>
+
+<p>Vous avez déjà un compte ? <a [routerLink]="['/login']">Connectez-vous ici</a></p>
+</div>

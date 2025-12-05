@@ -1,0 +1,66 @@
+.cart-container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cart-container h1 {
+  color: #c94c4c;
+  margin-bottom: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+th, td {
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+input[type="number"] {
+  width: 60px;
+  padding: 0.3rem;
+  text-align: center;
+}
+
+button {
+  padding: 0.5rem 0.8rem;
+  border: none;
+  background-color: #c94c4c;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #e86a6a;
+}
+
+.cart-summary {
+  text-align: right;
+}
+
+.cart-summary h3 {
+  margin-bottom: 1rem;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  background-color: #c94c4c;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #e86a6a;
+}
+

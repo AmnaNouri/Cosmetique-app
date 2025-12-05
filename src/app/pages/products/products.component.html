@@ -1,0 +1,22 @@
+<div class="products-container">
+  <h1>Nos Produits Cosmétiques</h1>
+
+  <!-- Filtres -->
+  <div class="filters">
+    <button *ngFor="let cat of categories" (click)="filterCategory(cat)">
+      {{ cat }}
+    </button>
+    <button (click)="filterCategory('All')">Tous</button>
+  </div>
+
+  <!-- Produits -->
+  <div class="products-grid">
+    <div class="product-card" *ngFor="let product of filteredProducts">
+      <img [src]="product.image" [alt]="product.name">
+      <h3>{{ product.name }}</h3>
+      <p>{{ product.description }}</p>
+      <span class="price">{{ product.price }} €</span>
+      <button class="btn-add" (click)="addToCart(product)">Ajouter au Panier</button>
+    </div>
+  </div>
+</div>

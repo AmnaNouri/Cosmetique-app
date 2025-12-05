@@ -1,0 +1,12 @@
+<div class="login-container">
+  <h1>Connexion</h1>
+
+  <form (ngSubmit)="login()" #loginForm="ngForm">
+    <input type="text" placeholder="Nom" [(ngModel)]="name" name="name" required>
+    <input type="password" placeholder="Mot de passe" [(ngModel)]="password" name="password" required>
+    <button type="submit">Se connecter</button>
+  </form>
+
+  <p style="color: red">{{ error }}</p>
+  <p><a [routerLink]="['/signup']">Inscrivez-vous ici</a></p> 
+</div>

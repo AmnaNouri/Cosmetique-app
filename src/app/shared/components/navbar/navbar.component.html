@@ -1,0 +1,22 @@
+<nav class="navbar">
+  <div class="logo"><a routerLink="/">CosmoStat</a></div>
+  <ul class="nav-links">
+    <li><a routerLink="/">Accueil</a></li>
+    <li><a routerLink="/products">Produits</a></li>
+    <li><a routerLink="/cart">Panier</a></li>
+    <li><a routerLink="/blog">Blog</a></li>
+    <li><a routerLink="/about">À propos</a></li>
+    <li><a routerLink="/contact">Contact</a></li>
+
+    <li *ngIf="!currentUser"><a routerLink="/login">Login</a></li>
+    <li *ngIf="!currentUser"><a routerLink="/signup">Signup</a></li>
+
+    <li *ngIf="currentUser">
+      <button (click)="logout()">Déconnexion</button>
+    </li>
+
+    <li *ngIf="currentUser?.role === 'admin'">
+      <a routerLink="/admin">Dashboard Admin</a>
+    </li>
+  </ul>
+</nav>

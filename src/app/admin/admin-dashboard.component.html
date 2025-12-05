@@ -1,0 +1,38 @@
+<h2>Admin Dashboard - Gestion des Produits</h2>
+
+<button (click)="addProduct()">Ajouter un produit</button>
+
+<div *ngIf="editingProduct" class="edit-form">
+  <h3>{{ editingProduct.id ? 'Modifier' : 'Ajouter' }} un produit</h3>
+  <input type="text" placeholder="Nom" [(ngModel)]="editingProduct.name">
+  <input type="number" placeholder="Prix" [(ngModel)]="editingProduct.price">
+  <input type="text" placeholder="Catégorie" [(ngModel)]="editingProduct.category">
+  <textarea placeholder="Description" [(ngModel)]="editingProduct.description"></textarea>
+  <button (click)="saveProduct()">Enregistrer</button>
+  <button (click)="cancelEdit()">Annuler</button>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nom</th>
+      <th>Prix</th>
+      <th>Catégorie</th>
+      <th>Description</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let product of products">
+      <td>{{product.name}}</td>
+      <td>{{product.price}}</td>
+      <td>{{product.category}}</td>
+      <td>{{product.description}}</td>
+      <td>
+        <button (click)="editProduct(product)">Modifier</button>
+        <button (click)="deleteProduct(product.id)">Supprimer</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+

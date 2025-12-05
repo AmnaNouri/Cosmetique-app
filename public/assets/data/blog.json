@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "5 astuces pour une peau éclatante",
+    "summary": "Découvrez comment garder une peau saine et lumineuse au quotidien.",
+    "content": "Contenu détaillé de l'article...",
+    "image": "assets/images/blog1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Les bienfaits des produits naturels",
+    "summary": "Pourquoi choisir des cosmétiques bio et naturels est important.",
+    "content": "Contenu détaillé de l'article...",
+    "image": "assets/images/blog2.jpg"
+  }
+]
